@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Letter For You ❤️</title>
+  <link rel="stylesheet" href="File/style.css">
+</head>
+<body>
+
+<div class="book-container">
+  <div class="book" id="book">
+
+    <!-- PAGE 1: WELCOME -->
+    <section class="page active" id="page1">
+      <div class="page-content center">
+        <div class="flower">🌷</div>
+        <p class="small-title">A SPECIAL MESSAGE FOR YOU</p>
+        <h1>Happy New Year,<br>My Favourite Jitu😘 ❤️</h1>
+
+        <p class="poem">
+          বছর বদলাবে, সময় বদলাবে, বদলে যাবে
+          ক্যালেন্ডারের অসংখ্য পাতা; তবুও কিছু
+          অনুভূতি থেকে যাক অপরিবর্তিত, আর
+          আমাদের গল্প এগিয়ে যাক নতুন এক ঠিকানায়।
+        </p>
+
+        <p class="signature">A New Chapter Begins With You🫶🏻...</p>
+        <button onclick="nextPage(); bgm.play()">Continue 💙</button>
+      </div>
+    </section>
+
+    <!-- PAGE 2: LETTER -->
+    <section class="page" id="page2">
+      <div class="page-content center">
+        <div class="envelope">💌</div>
+        <h1>A Letter For You</h1>
+        <p>কিছু কথা আছে, যা তোমাকে বলা প্রয়োজন...</p>
+
+        <button id="openLetter" onclick="openMyLetter()">
+          Open My Letter 💙
+        </button>
+
+        <div id="letterText" class="letter hidden">
+          <h2>My Dearest Jannat😌🫶🏻 </h2>
+
+          <p>প্রিয় JANNAT </p>
+
+          <p>
+            জানি না ঠিক কোন কথাটা দিয়ে শুরু করব।
+            তবে এটুকু জানি, তোমাকে ঘিরে আমার
+            মনের ভেতর অনেক সুন্দর অনুভূতি জমে আছে। জমে আছে না বলা অনেক কথা।
+          </p>
+
+          <p>
+            নতুন একটা বছর শুরু হলো। শেষ হয়ে গেল দীর্ঘ ১টি বছর। সময় সময়ের মতো কেটেছে, জানি সময় কারো জন্য অপেক্ষা করে না। সময় চলতে থাকে নিজের গতিতে। কিন্তু আমি অপেক্ষা করেছি,,, হ্যাঁ করেছি তোমার অপেক্ষা, কারণ তুমি মানুষটা আমার অতি প্রিয় ও শখের একটা মানুষ 😌 জানি না
+            সামনের দিনগুলো আমাদের জন্য কী নিয়ে
+            অপেক্ষা করছে। তবে আমি চাই, এই পথচলায়
+            আমরা একে অপরের পাশে থাকি।
+          </p>
+
+          <p>
+            আমি তোমার কাছে নিখুঁত কেউ হওয়ার
+            প্রতিশ্রুতি দিতে পারব না। তবে প্রতিদিন
+            নিজেকে একটু ভালো মানুষ করে তোলার
+            চেষ্টা করতে পারব। তোমার কথার মূল্য আমার কাছে অনেক বেশি।
+          </p>
+
+          <p>
+            তোমার সঙ্গে অনেক গল্প করতে চাই,
+            অনেক সুন্দর স্মৃতি তৈরি করতে চাই। তোমার সাথে আরো নতুন কিছু স্মৃতি তৈরি করতে চাই😌🫶🏻
+          </p>
+
+          <p>বছর বদলাক বছরের মতো,, কেটে যাক সময়,, শুধু আমরা দুজন থাকি একসাথে এটাই চাওয়া। ❤️</p>
+
+          <h3>With lots of love,<br>Yours Always ❤️</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 3: MEMORIES -->
+    <section class="page" id="page3">
+      <div class="page-content">
+        <h1 class="center">Our Memories 📸</h1>
+        <p class="center subtitle">
+          Every Picture Has A Story...
+        </p>
+
+        <div class="gallery">
+          <div class="photo">
+            <img src="memory1.jpg" alt="Memory 1">
+            <p>A Beautiful Memory ❤️</p>
+          </div>
+
+          <div class="photo">
+            <img src="memory2.jpg" alt="Memory 2">
+            <p>My Favourite Moment</p>
+          </div>
+
+          <div class="photo">
+            <img src="memory3.jpg" alt="Memory 3">
+            <p>A Day To Remember</p>
+          </div>
+
+          <div class="photo">
+            <img src="memory4.jpg" alt="Memory 4">
+            <p>Little Moments ❤️</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 4: REASONS -->
+    <section class="page" id="page4">
+      <div class="page-content">
+        <h1 class="center">10 Reasons ❤️</h1>
+        <p class="center subtitle">
+          Why You Are Special To Me
+        </p>
+
+        <div id="reasons" class="card-list"></div>
+
+        <div class="center">
+          <button id="reasonBtn" onclick="revealReason()">
+            Reveal A Reason 💙
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 5: PROMISES -->
+    <section class="page" id="page5">
+      <div class="page-content">
+        <h1 class="center">Our Promises 🫂</h1>
+        <p class="center subtitle">
+          Little Promises, Deep Feelings
+        </p>
+
+        <div id="promises" class="card-list"></div>
+
+        <div class="center">
+          <button id="promiseBtn" onclick="revealPromise()">
+            Reveal Promise 💙
+          </button>
+
+          <p id="finalPromise" class="final hidden">
+            Promises are easy to make,<br>
+            but beautiful to keep. ❤️
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 6: ENDING -->
+    <section class="page" id="page6">
+      <div class="page-content center">
+        <div class="flower">🌹</div>
+        <h1>A New Beginning</h1>
+
+        <p class="poem">
+          হয়তো সব দিন একই রকম সুন্দর হবে না,
+          হয়তো কখনো অভিমান হবে, কখনো ভুল হবে।
+          তবুও প্রতিটি নতুন দিনে আমরা যেন
+          একে অপরকে বোঝার চেষ্টা করি। আর রাগ করে বলে হলেও কখনো যাতে একে অপরকে ছেড়ে না যাই 🥺
+        </p>
+
+        <h2>Let's Write A Beautiful Story Together ❤️</h2>
+
+        <p class="signature">
+          With love, just for you...
+        </p>
+
+        <div class="heart">♥</div>
+        <p>THE BEGINNING OF OUR NEW CHAPTER</p>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<!-- PAGE NAVIGATION -->
+<div class="navigation">
+  <button id="prevBtn" onclick="prevPage()" disabled>
+    ← Previous
+  </button>
+
+  <span id="pageNumber">1 / 6</span>
+
+  <button id="nextBtn" onclick="nextPage()">
+    Next →
+  </button>
+</div>
+<audio id="bgm" src="song.mp3" controls loop style="position:fixed; top:8px; left:8px; z-index:20; width:250px"></audio>
+
+<button style="position:fixed; top:8px; right:8px; z-index:10; margin:0; padding:10px 14px"
+  onclick="bgm.paused ? bgm.play() : bgm.pause()">
+  🎵
+</button>
+<script src="File/script.js"></script>
+</body>
+</html>
